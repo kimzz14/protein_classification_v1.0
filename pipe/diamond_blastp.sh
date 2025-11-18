@@ -1,7 +1,7 @@
 ############################################################################################
 threadN=$1
-queryDir=$3
-queryID=$2
+queryDir=$2
+queryID=$3
 ############################################################################################
 
 if [ -z ${threadN} ]; then
@@ -28,4 +28,4 @@ diamond blastp \
     --subject-cover 90 \
     -e 1e-10 \
     1> result/${queryID}.diamond.log \
-    1> result/${queryID}.diamond.err
+    2> result/${queryID}.diamond.err
