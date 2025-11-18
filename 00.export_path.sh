@@ -1,0 +1,1 @@
+conda activate proten_classification_v1.0
